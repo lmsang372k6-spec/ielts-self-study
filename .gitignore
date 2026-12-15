@@ -1,0 +1,14 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# XeLaTeX temporary build folders & artifacts
+latex/.build/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

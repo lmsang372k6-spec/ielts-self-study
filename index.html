@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Logic Studio — Lộ Trình Tiếng Anh Bản Chất &amp; IELTS 6.5</title>
+  <meta name="description" content="Hệ thống tự học Tiếng Anh Bản chất & IELTS Academic 12 tháng (3.5–4.5 lên 6.0–6.5) theo tư duy logic: 4 Khóa học, 17 PDF tinh gọn, 6 Skill Gemini Web và Sổ Cloze.">
+  <meta property="og:title" content="IELTS Logic Studio — Lộ Trình Tự Học 12 Tháng">
+  <meta property="og:description" content="50% Tiếng Anh Thuần → 50% Chuyển hóa IELTS Academic. Học linh động 1h–1h30/ngày theo 3 mức năng lượng.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lmsang372k6-spec.github.io/ielts-self-study/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D4ED8'/%3E%3Cpath d='M9 9.5A2.5 2.5 0 0 1 11.5 7H23v18H11.5a2.5 2.5 0 0 1 0-5H23' fill='none' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ielts_logic_hub_theme");
+        var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && preferDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./web/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển thẳng tới nội dung chính</a>
+
+  <!-- Nav Archetype: N5 Floating Pill with Apple Translucent Glass -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+            <path d="M8 7h8"/><path d="M8 11h6"/>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <span class="brand-title">IELTS Logic Studio</span>
+          <span class="brand-sub">3.5–4.5 → 6.0–6.5 · 4 Khóa</span>
+        </div>
+      </div>
+
+      <nav class="floating-pill-nav" aria-label="Điều hướng chính" role="tablist">
+        <button type="button" class="nav-pill is-active" role="tab" aria-selected="true" data-tab="today" id="tab-btn-today">Hôm nay</button>
+        <button type="button" class="nav-pill" role="tab" aria-selected="false" data-tab="courses" id="tab-btn-courses">4 Khóa &amp; 14 Ngày</button>
+        <button type="button" class="nav-pill" role="tab" aria-selected="false" data-tab="resources" id="tab-btn-resources">Kho Tài Nguyên</button>
+        <button type="button" class="nav-pill" role="tab" aria-selected="false" data-tab="skills" id="tab-btn-skills">6 Skill AI</button>
+        <button type="button" class="nav-pill" role="tab" aria-selected="false" data-tab="cloze" id="tab-btn-cloze">Cloze &amp; Lỗi</button>
+      </nav>
+
+      <div class="header-actions">
+        <a class="action-pdf-link" href="./Lo-Trinh-Tu-Hoc-Tieng-Anh-IELTS-12-Thang-Master.pdf" target="_blank" rel="noopener" aria-label="Mở Master PDF Lộ Trình">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+          </svg>
+          <span class="action-pdf-label">Master PDF</span>
+        </a>
+        <button type="button" class="icon-btn" id="open-sync-btn" aria-label="Sao lưu tiến độ và cập nhật web" title="Sao lưu &amp; Cập nhật Web">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle-btn" aria-label="Đổi giao diện Sáng / Tối" title="Đổi giao diện Sáng / Tối">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-shell">
+    <!-- Calm Apple Hero Overview Bar -->
+    <section class="hero-band" aria-label="Tổng quan hệ thống học">
+      <div class="hero-copy">
+        <p class="eyebrow">HỆ THỐNG TỰ HỌC BẢN CHẤT · TƯ DUY LOGIC</p>
+        <h1 class="hero-title">Tiếng Anh thuần trước, IELTS chuẩn hóa sau.</h1>
+        <p class="hero-lede">1h–1h30 mỗi ngày linh động theo năng lượng. Nhắn AI bằng <code>EN + [từ Việt]</code> hằng ngày, nghe 75% video yêu thích kết hợp 25% giải mã âm, và gom cụm từ Cloze sẵn cho Web Flashcard.</p>
+        <div class="hero-stepper" id="hero-course-stepper" role="group" aria-label="Chọn nhanh khóa học"></div>
+      </div>
+      <div class="hero-metrics" aria-label="Chỉ số tiến độ hiện tại">
+        <div class="metric-tile">
+          <span class="metric-label">Khóa đang theo</span>
+          <span class="metric-value" id="hero-active-course">Khóa 01</span>
+        </div>
+        <div class="metric-tile">
+          <span class="metric-label">Weekly Quota</span>
+          <span class="metric-value tabular" id="hero-quota-ratio">0 / 9</span>
+        </div>
+        <div class="metric-tile">
+          <span class="metric-label">14 Ngày đầu</span>
+          <span class="metric-value tabular" id="hero-kickstart-ratio">0 / 14</span>
+        </div>
+        <div class="metric-tile">
+          <span class="metric-label">Thẻ Cloze</span>
+          <span class="metric-value tabular" id="hero-cloze-count">3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 1: HÔM NAY HỌC GÌ -->
+    <section id="panel-today" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-btn-today">
+      <div class="two-col-workflow">
+        <div class="card card-elevated">
+          <div class="card-head">
+            <div>
+              <span class="kicker">BƯỚC 1 · CHỌN TRẠNG THÁI HÔM NAY</span>
+              <h2>Phiên học linh động 1h–1h30</h2>
+            </div>
+            <div class="course-selector-wrap">
+              <label for="active-course-select" class="sr-only">Chọn Khóa đang học</label>
+              <select id="active-course-select" class="select-clean">
+                <option value="1">Khóa 1 · Tháng 1–3 (Nền thuần)</option>
+                <option value="2">Khóa 2 · Tháng 4–6 (Phản xạ B1–B2)</option>
+                <option value="3">Khóa 3 · Tháng 7–10 (IELTS Academic)</option>
+                <option value="4">Khóa 4 · Tháng 10.5–12 (Thi máy 6.5)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="energy-segmented" role="group" aria-label="Chọn mức năng lượng hôm nay" id="energy-mode-group"></div>
+
+          <div id="today-recipe-output" class="recipe-surface" aria-live="polite"></div>
+
+          <div class="speaking-loop-bar" aria-label="Trình tự mở khóa kỹ năng Nói">
+            <span class="loop-title">Chuỗi mở khóa Speaking:</span>
+            <div class="loop-steps">
+              <span class="loop-chip">1. Input hiểu (BBC/TED-Ed)</span>
+              <span class="loop-arrow" aria-hidden="true">→</span>
+              <span class="loop-chip">2. Nhặt 3–5 cụm</span>
+              <span class="loop-arrow" aria-hidden="true">→</span>
+              <span class="loop-chip">3. Nhại giọng</span>
+              <span class="loop-arrow" aria-hidden="true">→</span>
+              <span class="loop-chip loop-chip-accent">4. Nói cùng Skill 01</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-elevated">
+          <div class="card-head">
+            <div>
+              <span class="kicker">BƯỚC 2 · HẠN MỨC TUẦN (KHÔNG LỊCH CỨNG)</span>
+              <h2>Weekly Quota 4 Kỹ Năng</h2>
+            </div>
+            <button type="button" id="reset-quota-btn" class="btn-ghost">Tuần mới</button>
+          </div>
+          <p class="muted-note">Làm hôm nào tùy sức học trên trường, miễn đủ hạn mức cuối tuần là tiến độ cả năm không lệch.</p>
+          <div id="weekly-quota-list" class="quota-stack"></div>
+
+          <div class="sub-box-callout">
+            <strong>Nhắc nhanh 75/25:</strong> Xem video AI/Tech (40%) và Đời sống (60%) bằng phụ đề tiếng Anh bất cứ lúc nào rảnh; mỗi ngày nhắn tối thiểu 1 tin <code>EN + [VI]</code> qua <strong>Skill 05</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 4 KHÓA & 14 NGÀY ĐẦU -->
+    <section id="panel-courses" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-courses" hidden>
+      <div class="section-intro">
+        <span class="kicker">KIẾN TRÚC 12 THÁNG (50% THUẦN → 50% IELTS)</span>
+        <h2>4 Khóa học nối tiếp &amp; 14 ngày khởi động không phải nghĩ</h2>
+      </div>
+      <div id="courses-grid" class="courses-grid"></div>
+
+      <div class="card card-elevated kickstart-card">
+        <div class="card-head">
+          <div>
+            <span class="kicker">KHÓA 1 · TUẦN 1 &amp; 2</span>
+            <h3>Kế hoạch 14 ngày đầu tiên (chỉ mở 01-matGoc + IPA + DailyDictation + BBC 6m)</h3>
+          </div>
+          <span class="progress-pill tabular" id="kickstart-progress-pill">0 / 14 ngày</span>
+        </div>
+        <div id="kickstart-list" class="kickstart-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: KHO TÀI NGUYÊN (PDF, SÁCH, WEB, VIDEO + CHỈ MỤC MARKDOWN) -->
+    <section id="panel-resources" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-resources" hidden>
+      <div class="section-intro">
+        <span class="kicker">17 PDF SẠCH · TỦ SÁCH · 9 WEB · VIDEO ĐÃ XẾP HẠNG</span>
+        <h2>Kho tài nguyên lọc theo Khóa, Độ khó &amp; Ưu tiên</h2>
+      </div>
+
+      <div class="card filter-toolbar" role="region" aria-label="Bộ lọc tài nguyên">
+        <div class="filter-field">
+          <label for="filter-course">Khóa học</label>
+          <select id="filter-course" class="select-clean">
+            <option value="all">Tất cả 4 Khóa</option>
+            <option value="1">Khóa 1 (Tháng 1–3)</option>
+            <option value="2">Khóa 2 (Tháng 4–6)</option>
+            <option value="3">Khóa 3 (Tháng 7–10)</option>
+            <option value="4">Khóa 4 (Tháng 10.5–12)</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filter-type">Loại nguồn</label>
+          <select id="filter-type" class="select-clean">
+            <option value="all">Tất cả loại</option>
+            <option value="PDF Huy Forum">PDF Huy Forum</option>
+            <option value="PDF Chính thống">PDF Chính thống</option>
+            <option value="Web">Website học tập</option>
+            <option value="Video / Podcast">Video / Podcast</option>
+            <option value="Sách">Sách tham khảo</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filter-priority">Mức ưu tiên</label>
+          <select id="filter-priority" class="select-clean">
+            <option value="all">Mọi mức ưu tiên</option>
+            <option value="P0">P0 — Học trước / Bắt buộc</option>
+            <option value="P1">P1 — Bổ trợ chọn lọc</option>
+            <option value="Tra cứu">Tra cứu Debug</option>
+          </select>
+        </div>
+        <div class="filter-field filter-search">
+          <label for="filter-search">Tìm nhanh</label>
+          <input id="filter-search" type="search" class="input-clean" placeholder="Gõ tên file, kỹ năng, web...">
+        </div>
+      </div>
+
+      <p class="results-meta tabular" id="resources-count-label">Đang hiển thị tài nguyên</p>
+      <div id="resources-grid" class="resources-grid"></div>
+
+      <div class="card card-elevated guides-panel">
+        <div class="card-head">
+          <div>
+            <span class="kicker">CHỈ MỤC MARKDOWN MỞ (ĐỌC TRỰC TIẾP TRÊN WEB)</span>
+            <h3>9 Tài liệu Hướng dẫn &amp; Chuẩn Giám Khảo</h3>
+          </div>
+          <a class="btn-secondary" href="https://github.com/lmsang372k6-spec/ielts-self-study" target="_blank" rel="noopener">Mở trên GitHub</a>
+        </div>
+        <div id="guides-grid" class="guides-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: 6 SKILL GEMINI WEB -->
+    <section id="panel-skills" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-skills" hidden>
+      <div class="section-intro">
+        <span class="kicker">DÁN VÀO GEMINI WEB GEMS + NOTEBOOKLM</span>
+        <h2>Bộ 6 Skill ngắn gọn, tư duy mở &amp; văn phong hiện đại</h2>
+        <p class="muted-note">Mọi Skill đều ngắn để tránh loãng ngữ cảnh khi gắn kèm NotebookLM. <strong>Skill 01 (AI Nói)</strong> giữ ngữ điệu chuẩn hiện đại và không nhại lỗi sai; gõ <code>[CHẤM BAND]</code> khi muốn kiểm tra Band 4.0–9.0 theo chuẩn <code>ielts.org</code>.</p>
+      </div>
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
+
+    <!-- TAB 5: SỔ LỖI & THẺ CLOZE CHO WEB FLASHCARD -->
+    <section id="panel-cloze" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-cloze" hidden>
+      <div class="two-col-workflow">
+        <div class="card card-elevated">
+          <div class="card-head">
+            <div>
+              <span class="kicker">NGUỒN TỪ VỰNG THEO 4 KHÓA</span>
+              <h2>Lưu cụm từ Cloze (Sẵn Schema Web Flashcard)</h2>
+            </div>
+          </div>
+
+          <div id="vocab-sources-summary" class="vocab-source-list"></div>
+
+          <form id="cloze-form" class="cloze-form">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="f-chunk">Cụm từ / Collocation *</label>
+                <input id="f-chunk" class="input-clean" type="text" required placeholder="vd: keep up with">
+              </div>
+              <div class="form-group">
+                <label for="f-meaning">Nghĩa ngắn gọn (VI) *</label>
+                <input id="f-meaning" class="input-clean" type="text" required placeholder="vd: theo kịp tiến độ">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-cloze">Câu ví dụ đục lỗ (Cloze Sentence) *</label>
+              <input id="f-cloze" class="input-clean" type="text" required placeholder="vd: It takes daily practice to ___ new AI tools.">
+            </div>
+            <div class="form-row-3">
+              <div class="form-group">
+                <label for="f-ipa">IPA (tùy chọn)</label>
+                <input id="f-ipa" class="input-clean" type="text" placeholder="/kiːp ʌp wɪð/">
+              </div>
+              <div class="form-group">
+                <label for="f-course">Khóa</label>
+                <select id="f-course" class="select-clean">
+                  <option value="1">Khóa 1</option>
+                  <option value="2">Khóa 2</option>
+                  <option value="3">Khóa 3</option>
+                  <option value="4">Khóa 4</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-skill">Kỹ năng</label>
+                <select id="f-skill" class="select-clean">
+                  <option value="Speaking">Speaking</option>
+                  <option value="Writing">Writing</option>
+                  <option value="Reading">Reading</option>
+                  <option value="Listening">Listening</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-nuance">Ghi chú sắc thái / Lỗi hay mắc (Why?)</label>
+              <input id="f-nuance" class="input-clean" type="text" placeholder="vd: Không dịch word-by-word; tránh dùng sai giới từ">
+            </div>
+            <div class="form-group">
+              <label for="f-mysent">Câu tự đặt của bạn</label>
+              <input id="f-mysent" class="input-clean" type="text" placeholder="vd: I watch Kurzgesagt to keep up with AI trends.">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Lưu thẻ Cloze</button>
+              <button type="button" id="export-json-btn" class="btn-secondary">Xuất JSON Flashcard</button>
+              <label class="btn-ghost file-import-label" for="import-json-input">
+                Nhập JSON
+                <input id="import-json-input" type="file" accept=".json,application/json" class="sr-only">
+              </label>
+            </div>
+          </form>
+        </div>
+
+        <div class="card card-elevated">
+          <div class="card-head">
+            <div>
+              <span class="kicker">DỮ LIỆU CỦA BẠN (LƯU TRÊN TRÌNH DUYỆT)</span>
+              <h2>Danh sách thẻ Cloze &amp; Lỗi đã lưu</h2>
+            </div>
+            <span class="progress-pill tabular" id="cloze-total-pill">3 thẻ</span>
+          </div>
+          <div id="cloze-cards-list" class="cloze-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sheet 1: Backup & Easy Update Workflow -->
+  <dialog id="sync-modal" class="sheet-modal" aria-labelledby="sync-modal-title">
+    <div class="sheet-shell">
+      <div class="sheet-head">
+        <div>
+          <span class="kicker">ĐỒNG BỘ &amp; CẬP NHẬT DỄ DÀNG</span>
+          <h2 id="sync-modal-title">Sao lưu tiến độ &amp; Chỉnh sửa Web</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-dialog="sync-modal" aria-label="Đóng cửa sổ">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sheet-section">
+        <h3>1. Đồng bộ tiến độ học giữa Máy tính ↔ Điện thoại</h3>
+        <p class="muted-note">Tiến độ Weekly Quota, Checklist 14 ngày, Tài nguyên đã xong và Sổ Cloze lưu cục bộ theo trình duyệt. Hãy xuất 1 file <code>.json</code> để chuyển qua lại giữa thiết bị hoặc sao lưu định kỳ.</p>
+        <div class="form-actions">
+          <button type="button" id="export-full-state-btn" class="btn-primary">Tải bản sao lưu đầy đủ (.json)</button>
+          <label class="btn-secondary file-import-label" for="import-full-state-input">
+            Khôi phục từ file (.json)
+            <input id="import-full-state-input" type="file" accept=".json,application/json" class="sr-only">
+          </label>
+        </div>
+      </div>
+
+      <div class="sheet-section">
+        <h3>2. Hai cách cập nhật nội dung, PDF hoặc link trên Web</h3>
+        <div class="sync-option">
+          <strong>Cách A — Sửa trực tiếp trên GitHub Web (30 giây, không cần máy tính)</strong>
+          <p class="muted-note">Mở file <code>web/roadmap-data.js</code> trên GitHub, thêm/sửa mục tài liệu hoặc Skill rồi bấm <strong>Commit changes</strong>. GitHub Pages sẽ tự động cập nhật sau ~30–60 giây.</p>
+          <div class="form-actions">
+            <a class="btn-secondary" id="sync-edit-github-link" href="https://github.com/lmsang372k6-spec/ielts-self-study/edit/main/web/roadmap-data.js" target="_blank" rel="noopener">Mở trình sửa web/roadmap-data.js trên GitHub</a>
+            <a class="btn-ghost" id="sync-repo-link" href="https://github.com/lmsang372k6-spec/ielts-self-study" target="_blank" rel="noopener">Mở Repository GitHub</a>
+          </div>
+        </div>
+        <div class="sync-option">
+          <strong>Cách B — Cập nhật tại máy bằng 1 lệnh PowerShell</strong>
+          <p class="muted-note">Sau khi thêm PDF mới vào thư mục hoặc sửa file <code>.md</code> / <code>roadmap-data.js</code>, mở PowerShell tại thư mục gốc và chạy:</p>
+          <pre class="code-cmd">.\scripts\publish.ps1 "Cap nhat tai lieu tuan moi"</pre>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Sheet 2: Markdown Guide Quick Reader -->
+  <dialog id="reader-modal" class="sheet-modal sheet-modal-wide" aria-labelledby="reader-modal-title">
+    <div class="sheet-shell">
+      <div class="sheet-head">
+        <div>
+          <span class="kicker" id="reader-modal-kicker">CHỈ MỤC TÀI LIỆU</span>
+          <h2 id="reader-modal-title">Đọc tài liệu</h2>
+        </div>
+        <div class="sheet-head-actions">
+          <a class="btn-ghost" id="reader-github-link" href="https://github.com/lmsang372k6-spec/ielts-self-study" target="_blank" rel="noopener">Xem trên GitHub</a>
+          <button type="button" class="icon-btn" data-close-dialog="reader-modal" aria-label="Đóng trình đọc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="reader-body" class="reader-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Footer Archetype: Ft2 Inline minimal -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand">IELTS Logic Studio</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/lmsang372k6-spec/ielts-self-study" target="_blank" rel="noopener">GitHub Repo</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/lmsang372k6-spec/ielts-self-study/edit/main/web/roadmap-data.js" target="_blank" rel="noopener">Cập nhật web/roadmap-data.js</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <span>Lưu tiến độ cục bộ <code>localStorage</code></span>
+    </div>
+  </footer>
+
+  <div id="toast-live" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./web/roadmap-data.js"></script>
+  <script src="./web/app.js"></script>
+</body>
+</html>

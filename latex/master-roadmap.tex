@@ -1,0 +1,331 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{style_summary_cobalt}
+
+\setreportorg{HỆ THỐNG TỰ HỌC TIẾNG ANH BẢN CHẤT \& IELTS ACADEMIC}
+\setreporttitle{LỘ TRÌNH TỰ HỌC 12 THÁNG (3.5--4.5 LÊN 6.0--6.5)\\TƯ DUY LOGIC · 4 KHÓA HỌC · HỆ SINH THÁI AI}
+\setreportshorttitle{Lộ Trình Tiếng Anh Bản Chất \& IELTS 6.0--6.5 · 4 Khóa Học}
+\setreportsubtitle{Thiết kế đặc thù cho sinh viên Công nghệ học linh động 1h--1h30/ngày: 50\% Bản chất Tiếng Anh thuần (6 tháng đầu) sang 50\% Chuyển hóa IELTS Academic (6 tháng sau), đồng bộ Web Dashboard \& 6 Skill Gemini Web}
+\setreportmethod{\textbf{Kiến trúc Học tập Khoa học:} Thay thế việc cày đề thụ động và học từ rời rạc bằng \textbf{tư duy hệ thống (Cú pháp + Debug + Cụm từ Cloze)}, kết hợp tỷ lệ \textbf{75\% Input vui vẻ (AI/Tech + Đời sống) + 25\% Giải mã chủ động}, vòng lặp mở khóa Speaking \textit{Input $\rightarrow$ Cụm $\rightarrow$ Nhại $\rightarrow$ Nói}, và phản xạ giao tiếp \texttt{\textbf{\textcolor{ZoneBlueBorder}{EN + [VI]}}} hằng ngày với Gemini Web.}
+\setreportfooter{Kho Tự Học Logic · Chuẩn ielts.org (May 2023+) · Bộ 17 PDF Tinh Túy \& 6 Gemini Skills}
+\setreportcovercredits{\textbf{Đầu vào:} 3.5--4.5 \enspace|\enspace \textbf{Đích 1 năm:} 6.0--6.5 đều 4 kỹ năng \enspace|\enspace \textbf{Quỹ giờ:} 1h--1h30/ngày linh động \enspace|\enspace \textbf{Chi phí ngoài:} 0 VNĐ}
+\setroadmapheading{SƠ ĐỒ BỐN KHÓA HỌC NỐI TIẾP TRONG 12 THÁNG (50/50 CÂN BẰNG)}
+
+\begin{document}
+
+\makereportcover{%
+  \roadmapcard{ZoneBlue}{KHÓA 01 · THÁNG 1--3}{Giải mã Nền tảng Thuần (A2 lên B1 sớm)}{Chuẩn hóa 44 âm IPA, cấu trúc câu logic (6 thì lõi, mạo từ, mệnh đề), nghe chép DailyDictation, 60 cụm đời sống và bắt đầu nhắn tin EN + [VI] mỗi ngày.}%
+  \roadmapcard{ZoneTeal}{KHÓA 02 · THÁNG 4--6}{Phản xạ Tự nhiên \& Cầu nối Học thuật}{Mở tai đa giọng ELLLO/TED-Ed/Kurzgesagt (75/25), phân rã câu dài Reading, viết đoạn T-S-E-F bằng tiếng Anh và mở khóa Speaking theo mạch video vừa xem.}%
+  \roadmapcard{ZoneOrange}{KHÓA 03 · THÁNG 7--10}{Chuyển hóa IELTS Academic (Tận dụng Hè)}{Làm chủ Reverse Reading, 18 dạng Writing Task 1, 4 dạng Task 2, Listening Part 1--4 và Speaking Part 1--2--3 trên bộ đề Cambridge 9--14.}%
+  \roadmapcard{ZoneViolet}{KHÓA 04 · THÁNG 10.5--12}{Thực chiến Thi máy \& Chốt 6.0--6.5+}{Full Test bấm giờ Cam 15--20 trên YouPass/TID/STUDY4 và đề Inspera chính chủ BC/IDP; bật công tắc [CHẤM BAND] vá sạch lỗi lặp từ Error Log.}%
+}
+
+\makereporttoc
+
+% ==============================================================================
+% CHẶNG 1: TRIẾT LÝ LOGIC & NHỊP HỌC LINH ĐỘNG
+% ==============================================================================
+\reportchapter[Triết lý Logic \& Thực đơn 1h--1h30/ngày]{CHẶNG 01 · TRIẾT LÝ \& PHƯƠNG PHÁP}{Thiết Kế Cho Não Tư Duy Logic \& Nhịp Học Linh Động 1h--1h30/Ngày}{Xóa bỏ kiểu học thuộc lòng rời rạc và thời khóa biểu cứng nhắc; biến tiếng Anh thành một hệ thống có quy luật dễ kiểm thử và bền vững suốt 12 tháng}
+
+\chaptermeta{01-lo-trinh, 05-lich-hoc-tuan, web/index.html}{50\% Thuần sang 50\% IELTS}{Không ép nói chay · 3 mức năng lượng · 14 ngày đầu}
+
+\chapterobjectives{Hiểu rõ tại sao người học kỹ thuật hay bị "tắc" ở từ vựng rời rạc và nghe trôi tuột; nắm vững mô hình \textbf{4 nút thắt $\rightarrow$ 4 giải pháp logic}, \textbf{Thực đơn 3 mức năng lượng} cho 1h--1h30 mỗi ngày, và lộ trình \textbf{14 ngày khởi động không phải nghĩ}.}
+
+\section{Vì Sao Người Tư Duy Logic Khó Vào Với Cách Học Tiếng Anh Cũ?}
+
+\begin{trapbox}{So sánh Cách Học Cũ Dễ Bỏ Cuộc vs. Kiến Trúc Tư Duy Logic}
+Sinh viên Công nghệ thường hiểu khái niệm kỹ thuật rất nhanh nhưng lại mất kiên nhẫn khi gặp cách học tiếng Anh truyền thống vì thiếu tính hệ thống:
+\trapcompare{%
+  Chép từ đơn rời rạc rồi nhẩm thuộc lòng $\rightarrow$ \kwred{quên sau 48 giờ}. Ép nói chay khi chưa có cụm câu $\rightarrow$ \kwred{đứng hình}. Cố theo lịch cứng 3 buổi/tuần $\rightarrow$ \kwred{gãy nhịp khi có đồ án}.%
+}{%
+  Nạp từ dưới dạng \hlgreen{Cụm từ Cloze trong câu thật}. Mở khóa Nói theo chuỗi \hlblue{Input $\rightarrow$ Cụm $\rightarrow$ Nhại $\rightarrow$ Nói}. Học linh động theo \hlkey{3 mức năng lượng + Weekly Quota}.%
+}
+\end{trapbox}
+
+\begin{conceptbox}[4 TRỤ CỘT PHƯƠNG PHÁP]{Cơ Chế Vận Hành Cho Sinh Viên ĐH Công Nghệ}
+\begin{enumerate}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Tỷ lệ 50/50 (6 tháng Thuần + 6 tháng IELTS):} Khóa 1--2 xây bản chất âm thanh, cú pháp và phản xạ đời sống trước; Khóa 3--4 mới chuyển hóa sang chiến thuật đọc ngược, mô tả biểu đồ và thực chiến thi máy \kw{IELTS on Computer}.
+  \item \textbf{Nghe 75/25 (Vui vẻ + Giải mã):} \textbf{75\%} thời gian xem/nghe video AI, Công nghệ (40\%) và Đời sống (60\%) có phụ đề tiếng Anh để não thấm tự nhiên; \textbf{25\%} còn lại (3--4 lần $\times$ 15 phút/tuần) nghe chép trên \sig{DailyDictation} hoặc nhại lại đoạn 60 giây để sửa dứt điểm lỗi mất âm cuối \sig{-s/-ed}.
+  \item \textbf{Ngữ pháp kiểu "Cú pháp + Debug":} Chỉ học khung cú pháp lõi trong Khóa 1; từ Khóa 2 trở đi \textbf{sai lỗi nào khi viết/nói thật mới mở đúng mục đó để vá}, tuyệt đối không cày vẹt 100 trang lý thuyết khô khan.
+  \item \textbf{Giao tiếp AI hằng ngày kiểu \sig{EN + [VI]}:} Khi hỏi Gemini Web (kể cả nghiên cứu chuyên ngành AI/IT), cố gắng gõ tiếng Anh và kẹp \sig{[từ Việt]} lúc bí để \sig{Skill 05} chuyển thành \kwteal{100\% tiếng Anh hiện đại} và giải thích theo trình tự logic.
+\end{enumerate}
+\end{conceptbox}
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{tikzpicture}[
+    node distance=6mm and 7mm,
+    box/.style={draw=BrandPrimary!70,fill=ZoneBlueBg!60,rounded corners=4pt,minimum height=11mm,text width=32mm,align=center,font=\sffamily\bfseries\fontsize{8.3pt}{10.5pt}\selectfont,text=InkPrimary},
+    arrow/.style={-{Stealth[length=2.4mm]},thick,draw=BrandPrimary}
+  ]
+    \node[box,fill=ZoneBlueBg] (n1) {1. INPUT HIỂU\\[-1pt]{\normalfont\fontsize{7.5pt}{9.5pt}\selectfont BBC 6m / TED-Ed / ELLLO}};
+    \node[box,fill=ZoneTealBg,draw=ZoneTeal!70,right=of n1] (n2) {2. NHẶT 3--5 CỤM\\[-1pt]{\normalfont\fontsize{7.5pt}{9.5pt}\selectfont Collocation / Cloze thật}};
+    \node[box,fill=ZoneAmberBg,draw=ZoneAmber!70,right=of n2] (n3) {3. NHẠI GIỌNG\\[-1pt]{\normalfont\fontsize{7.5pt}{9.5pt}\selectfont Shadowing + YouGlish}};
+    \node[box,fill=ZoneEmeraldBg,draw=ZoneEmerald!70,right=of n3] (n4) {4. NÓI CÓ KHUNG\\[-1pt]{\normalfont\fontsize{7.5pt}{9.5pt}\selectfont Gemini Skill 01 (EN+[VI])}};
+    \draw[arrow] (n1) -- (n2);
+    \draw[arrow] (n2) -- (n3);
+    \draw[arrow] (n3) -- (n4);
+  \end{tikzpicture}
+  \caption{Chuỗi mở khóa kỹ năng Nói: luôn nạp ngữ cảnh và cụm câu trước khi mở miệng nói.}
+\end{figure}
+
+\section{Thực Đơn 3 Mức Năng Lượng \& Hạn Mức Tuần (Không Thời Khóa Biểu Cứng)}
+
+Mỗi ngày chỉ cần chọn đúng trạng thái cơ thể hôm đó (\textbf{Xanh / Vàng / Đỏ}), làm hôm nào tùy ý miễn cuối tuần đánh dấu đủ \hlkey{8 ô Weekly Quota} (3 phiên Nghe giải mã, 2 phiên Đọc, 2--3 phiên Nói, 2 phiên Viết/Sửa câu):
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Thực đơn phiên học linh động 1h--1h30/ngày (tự đổi theo sức học trên trường).}
+  \begin{reporttblr}{colspec={Q[l,m,28mm] Q[c,m,22mm] X[l,m] Q[l,m,38mm]}}
+    Mức năng lượng & Thời lượng & Cấu trúc phiên học gợi ý & Hoàn cảnh áp dụng \\
+    \kwgreen{Mức XANH}\\(Học sâu thoải mái) & \textbf{75--90 phút}\\(chia 2 chặng) & \textbf{45p Trọng tâm:} Đọc giải mã / Viết logic / Dictation + Speaking có khung. \textbf{+ 30--45p Tự nhiên:} Video AI/Đời sống + chat \sig{EN+[VI]} (\sig{Skill 05}) + lưu 3--5 cụm Cloze. & Ngày ở nhà tỉnh táo, không vướng deadline gấp \\
+    \kwamber{Mức VÀNG}\\(Nhẹ giữ nhịp) & \textbf{45--60 phút} & \textbf{25p Chủ động:} 1 bài DailyDictation / ForumFlash / sửa 1 đoạn viết. \textbf{+ 25p Tiếp xúc:} Nghe BBC 6m / ELLLO / TED-Ed + tóm tắt 3 câu với \sig{Skill 01}. & Ngày học nhiều trên trường hoặc hơi mệt \\
+    \kwred{Mức ĐỎ}\\(Tuần thi ĐH) & \textbf{25--30 phút} & \textbf{10p Ôn cụm Cloze} + \textbf{15p Xem 1 tập BBC 6m / video ngắn} (Eng sub) + gõ 1 tin nhắn \sig{EN+[VI]} cho AI. & Tuần thi cuối kỳ hoặc chạy đồ án tốt nghiệp \\
+  \end{reporttblr}
+\end{table}
+
+\begin{warnbox}[KHÔNG PHẢI NGHĨ]{Kế Hoạch 14 Ngày Khởi Động Đầu Tiên (Chỉ Mở Đúng 1 PDF + 3 Công Cụ)}
+Trong 2 tuần đầu của Khóa 1, tạm cất toàn bộ 11 file PDF còn lại. Chỉ chạy thẳng theo \sig{01-matGoc-lo-trinh-14-ngay.pdf} (79 trang): \textbf{Ngày 1} làm bài test đầu vào (tr.4--11) + 4 nguyên âm IPA trên ForumFlash + 1 tập BBC 6 Minute English; \textbf{Ngày 2--6} mỗi ngày 1 bài trong \sig{01-matGoc} (S-V-O, từ nối, 4 thời điểm, mạo từ, collocation) + 2--3 bài ngắn DailyDictation + nhắn \sig{EN+[VI]} qua \sig{Skill 05}; \textbf{Ngày 7} kể chuyện cuối tuần 45 giây cho \sig{Skill 01}; \textbf{Ngày 8--13} hoàn tất các bài đọc/viết/nói ngắn trong \sig{01-matGoc} + 4 phụ âm hay mất của người Việt (\sig{/θ, ð, ʃ, tʃ/}); \textbf{Ngày 14} làm bài test cuối lộ trình trang 79 để biết chính xác điểm yếu trước khi sang \sig{02-SKILL-W-From0}.
+\end{warnbox}
+
+% ==============================================================================
+% CHẶNG 2: XÂU CHUỖI CHI TIẾT 4 KHÓA HỌC
+% ==============================================================================
+\reportchapter[Xâu Chuỗi 4 Khóa Học (12 Tháng)]{CHẶNG 02 · LỘ TRÌNH 4 KHÓA HỌC}{Xâu Chuỗi Từng Khóa Học (Khóa 1 đến Khóa 4) \& Cổng Kiểm Tra Chuyển Khóa}{Gắn đúng từng file PDF, sách, web, video và Skill AI vào từng giai đoạn để không bao giờ học nhảy cóc hoặc học thừa}
+
+\chaptermeta{01-lo-trinh-12-thang-tu-3.5-den-6.5.md}{Khóa 1--2: Thuần · Khóa 3--4: IELTS}{Đạt Gate Check mới sang Khóa sau}
+
+\section{Khóa 1 (Tháng 1--3): Giải Mã Nền Tảng Tiếng Anh Thuần (A2 lên B1 sớm)}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Trọng tâm:} Dựng lại 44 âm IPA chuẩn, hệ thống hóa câu đơn/ghép, 6 thì cơ bản, mạo từ và thói quen nghe--đọc cụm từ đời sống; chưa giải đề IELTS bấm giờ.
+  \item \textbf{Thứ tự tài liệu:} \kw{P0} \texttt{01-matGoc-\allowbreak lo-trinh-\allowbreak 14-ngay.pdf} (79p) $\rightarrow$ \texttt{02-SKILL-W-\allowbreak From0-\allowbreak mat-goc-\allowbreak 200-trang.pdf} (187p, lộ trình 8 tuần) + \texttt{05-huy-forum-\allowbreak vocabulary-\allowbreak 60-cum-\allowbreak ngu-canh.pdf} (16p, đọc mắt rút cụm). \kwteal{Tra cứu Debug:} \texttt{03-tong-hop-\allowbreak ngu-phap-\allowbreak 70-trang.pdf} (63p có đáp án).
+  \item \textbf{Web, Video \& AI:} \sig{ForumFlash} (IPA + A1--B1), \sig{DailyDictation} (Numbers $\rightarrow$ Stories $\rightarrow$ Conversations), \sig{BBC 6 Minute English}, \sig{Breaking News English} (Lv 2--3), \sig{YouGlish}; dùng hằng ngày \sig{Skill 05} + \sig{Skill 01} + ChatGPT Bot giao tiếp cơ bản Huy Forum.
+\end{itemize}
+
+\begin{summarybox}[CỔNG KIỂM TRA KHÓA 1 SANG 2]{Điều Kiện Chuyển Sang Khóa 2 (Cuối Tháng 3)}
+Hoàn thành \sig{01-matGoc} (test cuối $\ge 75\%$) và nửa đầu \sig{02-SKILL-W-From0}; nghe chép đạt $\ge 75\%$ ở mục \textit{Daily Conversations} trên DailyDictation; tự viết được đoạn văn 120 từ đúng thì và hòa hợp chủ--vị; nói liên tục 45--60 giây có khung gợi ý.
+\end{summarybox}
+
+\section{Khóa 2 (Tháng 4--6): Phản Xạ Tự Nhiên \& Cầu Nối Học Thuật (B1 lên B2 sớm)}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Trọng tâm:} Bứt lên nghe đa giọng tự nhiên (75\% vui / 25\% chủ động), phân rã câu nhiều mệnh đề khi đọc báo/tài liệu, viết đoạn T-S-E-F logic và chuyển từ giao tiếp đời thường sang cấu trúc nói 3 phần.
+  \item \textbf{Thứ tự tài liệu:} \kw{P0} \texttt{07-twoDoorIELTS-\allowbreak speaking-\allowbreak giao-tiep-\allowbreak va-ielts.pdf} (128p, giao tiếp $\rightarrow$ 4 kỹ năng), \texttt{06-vocab-\allowbreak essential-\allowbreak to-advanced-\allowbreak 83-trang.pdf} (83p, Collocation \& dịch Việt--Anh), \texttt{12-ielts-\allowbreak writing-\allowbreak mastery-guide-\allowbreak 36-trang-\allowbreak tieng-anh.pdf} (36p viết tiếng Anh), \texttt{08-luyenDocReading-\allowbreak tu-bat-dau.pdf} (85p, 107 mục đáp án). \kwamber{P1:} \texttt{13-luyen-ielts-\allowbreak cuoi-tuan-\allowbreak 4-ky-nang-\allowbreak 36-trang.pdf} (36p, có sẵn 2 link audio nhúng tr.2--3).
+  \item \textbf{Web, Video \& AI:} \sig{ELLLO} (đa giọng thực tế), \sig{TED-Ed} \& \sig{Kurzgesagt} (AI/Khoa học), \texttt{perfect-english-\allowbreak grammar.com}, \texttt{test-english.com} (B1--B2), \sig{Ozdic}, \sig{The IELTS Dictionary} (\textit{4000 Words} \& báo song ngữ); dùng \sig{Skill 01 + 03 + 04 + 05}.
+\end{itemize}
+
+\begin{summarybox}[CỔNG KIỂM TRA KHÓA 2 SANG 3]{Điều Kiện Chuyển Sang Khóa 3 (Cuối Tháng 6)}
+Đọc xong \sig{07-twoDoorIELTS} và \sig{12-ielts-writing-mastery-guide}; tóm tắt nói lại được nội dung 1 video TED-Ed/Kurzgesagt với \sig{Skill 01} mà ít kẹp tiếng Việt; làm thử 1 đề Cambridge 9--11 \textbf{không bấm giờ gắt} đạt khoảng \textbf{16--19/40 câu} ($\sim$Band 5.0).
+\end{summarybox}
+
+\section{Khóa 3 (Tháng 7--10 · Hè): Chuyển Hóa Sang IELTS Academic (5.0 lên 6.0)}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Trọng tâm:} Tận dụng quỹ thời gian Hè để làm chủ trọn bộ dạng bài IELTS: kỹ thuật đọc ngược, bẫy Distractors Part 1--4, đủ 18 dạng Task 1 + 4 dạng Task 2, và Speaking Part 2 (2 phút) + Part 3.
+  \item \textbf{Thứ tự tài liệu:} \kw{P0} \texttt{09-reverse-reading-\allowbreak phan-1.pdf} (44p), \texttt{10-writing-task1-\allowbreak task2-100-trang.pdf} (98p), Ebook miễn phí \textit{The Key to IELTS Success} (Pauline Cullen). \kwamber{P1:} \texttt{11-ielts-task2-\allowbreak tu-bat-dau-86-trang.pdf} (86p), \texttt{huy-forum-megalive-\allowbreak 5-11-writing-reading-\allowbreak listening.pdf} (31p).
+  \item \textbf{Web, Video \& AI:} Luyện theo từng Part/dạng bài Cam 9--14 trên \sig{YouPass} / \sig{STUDY4} / \sig{TID}; \sig{DailyDictation} (360 bài IELTS Listening); \sig{IELTS Liz}; \sig{TED Talks}; bắt đầu bật \sig{[CHẤM BAND]} trên \sig{Skill 02} cuối Khóa + Forecast Speaking Bots 2026.
+\end{itemize}
+
+\section{Khóa 4 (Tháng 10.5--12): Thực Chiến Thi Máy \& Chốt 6.0--6.5+}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Trọng tâm:} Luyện Full Test bấm giờ trên giao diện thi máy chuẩn Việt Nam (sau 29/03/2025 thi máy 3 kỹ năng L-R-W; cuối 2026 có thêm lựa chọn viết tay Writing trên giấy trong kỳ thi máy), vá lỗi lặp từ Error Log.
+  \item \textbf{Nguồn chuẩn:} Full Test \textbf{Cambridge 15--20} (\sig{STUDY4 IELTS Test v2} / \sig{YouPass} / \sig{TID}), đề làm quen \textbf{Inspera} chính chủ \sig{British Council} \& \sig{IDP} (có thể đăng ký thi thử máy miễn phí tại văn phòng IDP/BC), 4 PDF chuẩn \sig{ielts.org}, \sig{Skill 01} \& \sig{Skill 02} chế độ \sig{[CHẤM BAND]}.
+  \item \textbf{Cổng thi thật:} 3 lần Full Test liên tiếp đạt Listening/Reading \textbf{26--30/40 (6.5--7.0)}, Writing \hlgreen{$\ge 6.0$}, Speaking \hlgreen{$\ge 6.0$}.
+\end{itemize}
+
+% ==============================================================================
+% CHẶNG 3: XẾP HẠNG ĐỘ KHÓ & ƯU TIÊN TÀI NGUYÊN
+% ==============================================================================
+\reportchapter[Xếp hạng Tài nguyên: Sách, 17 PDF, Web \& Video]{CHẶNG 03 · BẢNG XẾP HẠNG TÀI NGUYÊN}{Xếp Hạng Toàn Bộ 17 PDF, Tủ Sách Chuẩn, 9 Website \& Nguồn Video Theo Độ Khó}{Loại bỏ hoàn toàn 3 file PDF trùng/yếu (04, 14, 15) để kho chỉ còn đúng những tài liệu sạch, nối tiếp nhau từ dễ đến khó}
+
+\chaptermeta{02, 03, 06, 07-tu-sach.md}{17 PDF sạch · 9 Web · Tủ sách}{P0 (Bắt buộc) $\rightarrow$ P1 $\rightarrow$ Bản thay thế}
+
+\section{Bảng Xếp Hạng 17 File PDF Đã Tải Sẵn (Không Thừa Một File)}
+
+\begin{longtblr}[
+  theme = srcnavy,
+  caption = {Thứ tự sử dụng, số trang thật và lưu ý kỹ thuật của 17 PDF trong thư mục dự án.},
+]{colspec={Q[c,m,16mm] X[1.1,l,m] Q[c,m,12mm] Q[c,m,17mm] X[1.3,l,m]}, rowhead=1}
+  Khóa & File PDF (trong \sig{tai-lieu-*}) & Trang & Ưu tiên & Vai trò \& Lưu ý thực tế \\
+  Khóa 1 & \texttt{01-matGoc-\allowbreak lo-trinh-14-ngay.pdf} & 79 & \kwgreen{P0} & Khởi động 14 ngày đầu, có test đầu/cuối + 56 đáp án. \\
+  Khóa 1 & \texttt{02-SKILL-W-From0-\allowbreak mat-goc-200-trang.pdf} & 187 & \kwgreen{P0} & Lộ trình 8 tuần (56 ngày) ghép các mảnh nền rời rạc. \\
+  Khóa 1--2 & \texttt{05-huy-forum-vocabulary-\allowbreak 60-cum-ngu-canh.pdf} & 16 & \kwgreen{P0} & 60 cụm 10 nhóm đời sống. \kwred{Đọc mắt}, không nạp NotebookLM do lỗi font dấu ẩn. \\
+  Khóa 1--2 & \texttt{03-tong-hop-\allowbreak ngu-phap-70-trang.pdf} & 63 & \kw{Tra cứu} & Chữ sạch, có đáp án; mở đúng mục đang sai để Debug. \\
+  Khóa 1--2 & \texttt{07-twoDoorIELTS-\allowbreak speaking-\allowbreak giao-tiep-va-ielts.pdf} & 128 & \kwgreen{P0} & Giao tiếp đời thường $\rightarrow$ 4 kỹ năng IELTS (bỏ tr.128 cuối). \\
+  Khóa 2 & \texttt{06-vocab-essential-\allowbreak to-advanced-83-trang.pdf} & 83 & \kwgreen{P0} & Nguồn từ vựng Cloze số 1 + xưởng dịch Việt--Anh. \\
+  Khóa 2 & \texttt{12-ielts-writing-\allowbreak mastery-guide-\allowbreak 36-trang-tieng-anh.pdf} & 36 & \kwgreen{P0} & Viết hoàn toàn tiếng Anh, nâng cấp câu logic. \\
+  Khóa 2--3 & \texttt{08-luyenDocReading-\allowbreak tu-bat-dau.pdf} & 85 & \kwgreen{P0} & Reading tiền-Cambridge rất kỹ (107 mục giải thích). \\
+  Khóa 2--3 & \texttt{13-luyen-ielts-\allowbreak cuoi-tuan-4-ky-nang-\allowbreak 36-trang.pdf} & 36 & \kwamber{P1} & Thực hành 4 kỹ năng; có \kwteal{2 link audio nhúng tr.2--3}. \\
+  Khóa 3 & \texttt{09-reverse-reading-\allowbreak phan-1.pdf} & 44 & \kwgreen{P0} & Tư duy ngược, tách thành phần câu \& mã lỗi Reading. \\
+  Khóa 3--4 & \texttt{10-writing-task1-\allowbreak task2-100-trang.pdf} & 98 & \kwgreen{P0} & 18 dạng Task 1 + 12 chủ đề Task 2 + Error Map. \\
+  Khóa 3 & \texttt{11-ielts-task2-\allowbreak tu-bat-dau-86-trang.pdf} & 86 & \kwamber{P1} & 12 bài mẫu Task 2 từ cụm lên đoạn chi tiết. \\
+  Khóa 3--4 & \texttt{huy-forum-megalive-\allowbreak 5-11-...pdf} & 31 & \kwamber{P1} & Thực chiến T2 + Reading T/F/NG + Listening P3 MCQ. \\
+  Suốt 4 Khóa & 4 file PDF gốc từ \sig{ielts.org} & 21 & \kwviolet{Chuẩn} & Writing May 2023 \& Speaking Band Descriptors chính thức. \\
+\end{longtblr}
+
+\begin{insightbox}[ĐỘ SẠCH KHO PDF]{Vì Sao Đã Xóa Vĩnh Viễn 3 File 04, 14 và 15?}
+Kiểm tra trực tiếp ruột từng PDF cho thấy: file \sig{04} (41p) thiếu đáp án bài tập và lỗi ngắt dòng từng chữ; file \sig{14} (Tết 2025, 68p) trùng nội dung \sig{07/10/11} và chứa mẫu Speaking hơi cứng; file \sig{15} (14p) chỉ có duy nhất chủ đề học phí đại học. Loại bỏ 3 file này giúp bạn tập trung tuyệt đối vào 17 file không trùng lặp.
+\end{insightbox}
+
+\section{Tủ Sách Chuẩn Quốc Tế, 9 Website \& Nguồn Video Xếp Theo Độ Khó}
+
+\begin{longtblr}[
+  theme = srcnavy,
+  caption = {Xếp hạng sách bổ trợ, website luyện tập 0 đồng và kênh video/podcast từ A2 đến C1.},
+]{colspec={Q[c,m,18mm] X[l,m] Q[c,m,18mm] Q[l,m,54mm]}, rowhead=1}
+  Khóa / Mức & Nguồn Sách / Web / Video & Độ khó & Ghi chú chọn lọc (Không học tràn lan) \\
+  Khóa 1 & \textbf{ForumFlash} (\sig{forumflashstudy.com}) & A1--C2 & \kwgreen{P0} 101 bài ngữ pháp, IPA 44 âm, AI Writing/Speaking free. \\
+  Khóa 1 & \textbf{DailyDictation} (\sig{dailydictation.com}) & A2--C1 & \kwgreen{P0} Không cần login; học Numbers $\rightarrow$ Stories $\rightarrow$ IELTS. \\
+  Khóa 1 & \textbf{BBC 6 Minute English} & A2--B1 & \kwgreen{P0} 6 phút/tập rõ chữ, có 6 cụm từ \& transcript. \\
+  Khóa 1--2 & \textbf{ELLLO} (\sig{elllo.org}) & A2--B2 & \kwgreen{P0} Hội thoại đời sống >100 giọng thực tế toàn cầu. \\
+  Khóa 1--2 & \textbf{Perfect English Grammar} & A2--B2 & \kw{Debug} Làm 20 câu bài tập ngay tại lỗi vừa bị AI chỉ ra. \\
+  Khóa 1--2 & \textbf{Test-English} (\sig{test-english.com}) & A1--B2 & \kwamber{P1} Trắc nghiệm 4 kỹ năng theo CEFR (mở trình duyệt thường). \\
+  Khóa 1--2 & \textbf{TED-Ed} & B1 & \kwgreen{P0} Video 4--6p minh họa trực quan (AI, khoa học, xã hội). \\
+  Khóa 2 & \textbf{Kurzgesagt -- In a Nutshell} & B1--B2 & \kwgreen{P0} Hoạt hình AI/khoa học/khí hậu sát Listening Part 4. \\
+  Khóa 2 & \textit{English Grammar in Use} (Murphy) & B1--B2 & Chỉ mượn/mua nếu thích giấy; đã có ForumFlash + \sig{03}. \\
+  Khóa 2--3 & \textit{The Key to IELTS Success} (Pauline Cullen) & B1--B2+ & \kwgreen{P0} Ebook free chính chủ trên \sig{keytoielts.com}. \\
+  Khóa 2--3 & \textit{IELTS Vocabulary Up to Band 6.0} (Cullen) & 5.0--6.0 & \kwamber{P1} Rất tốt nếu muốn học thêm sách giấy theo chủ đề. \\
+  Khóa 3 & \textbf{The Official Cambridge Guide to IELTS} & 5.0--6.5 & Chọn 1 cuốn giấy tổng hợp nếu cần, hoặc dùng \sig{08--11} + IELTS Liz. \\
+  Khóa 3--4 & \textbf{The IELTS Dictionary} / \textbf{YouPass} / \textbf{STUDY4} & 4.5--7.0 & Chọn \textbf{1 web chính} luyện Cam 9--20 thi máy (+1 web phụ). \\
+  Khóa 3--4 & \textbf{TED Talks} & B2--C1 & Tư duy phản biện AI/Đời sống cho Task 2 \& Speaking Part 3. \\
+  Khóa 4 & \textbf{British Council IELTS Ready} \& \textbf{IDP Inspera} & 6.0--6.5+ & \kwgreen{P0} Giao diện thi máy chính thức phòng thi thật tại Việt Nam. \\
+\end{longtblr}
+
+% ==============================================================================
+% CHẶNG 4: NGUỒN TỪ VỰNG & SCHEMA WEB FLASHCARD
+% ==============================================================================
+\reportchapter[Nguồn Từ Vựng \& Web Flashcard]{CHẶNG 04 · TỪ VỰNG CHO WEB FLASHCARD}{Chiến Lược Nguồn Từ Vựng Theo 4 Khóa \& Schema Thẻ Cloze Cho Web Flashcard Tự Code}{Không chép danh sách từ tĩnh gây nhanh quên; tổ chức đúng nguồn theo từng Khóa để bạn rút cụm câu thật nạp thẳng vào Web Flashcard tương lai}
+
+\chaptermeta{03-nguon-tai-lieu.md · web/index.html}{Sentence Cloze + Collocation}{3--5 cụm/ngày · Sẵn JSON Export}
+
+\section{Nguồn Từ Vựng Chính Xác Theo Từng Khóa Học}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=3pt]
+  \item \textbf{Khóa 1 (Lõi đời sống):} \sig{05-huy-forum-vocabulary-60-cum-ngu-canh.pdf} (60 cụm hiện đại 10 nhóm) + \textit{4000 Essential English Words} trên \sig{The IELTS Dictionary} + \sig{ForumFlash Oxford A1--B1} + 6 cụm/tập \sig{BBC 6 Minute English}.
+  \item \textbf{Khóa 2 (Collocation \& Dịch tự nhiên):} \sig{06-vocab-essential-to-advanced-83-trang.pdf} (có hẳn \textit{Collocation Builder} \& \textit{Xưởng dịch Việt--Anh}) + \sig{07-twoDoorIELTS} + tra kết hợp từ trên \sig{Ozdic} \& \sig{Oxford Learner's} + 3--5 cụm/ngày từ video AI/ELLLO.
+  \item \textbf{Khóa 3 (Học thuật \& Paraphrase):} \sig{ForumFlash 25 Chủ đề IELTS} (ưu tiên 12 chủ đề cốt lõi: Tech/AI, Education, Work, Environment, Health, Cities/Transport, Society, Media, Culture, Economy, Crime/Cybersecurity, Globalization) + \textbf{Bảng Paraphrase Reading Cam 9--14} + \sig{10-writing-task1-task2-100-trang.pdf}.
+  \item \textbf{Khóa 4 (Siết độ chính xác):} Tập trung 100\% vào \textbf{Error Log cá nhân} và \textbf{600--800 cụm chủ lực} để bật miệng nhanh, không nạp thêm từ hiếm vô nghĩa.
+\end{itemize}
+
+\begin{examplebox}[THIẾT KẾ THẺ CHO WEB FLASHCARD]{Thẻ Cloze Câu Thật (Phù Hợp Não Logic) vs. Thẻ 2 Mặt Rời Rạc}
+Thay vì ghi \kwred{keep up with = theo kịp}, hãy lưu đúng 8 trường JSON (đã cài sẵn trong Tab 5 của \sig{web/index.html}) để mặt trước hiện câu đục lỗ ép não nhớ cách dùng trong ngữ cảnh:
+\begin{itemize}[leftmargin=1.3em,itemsep=2pt]
+  \item \sig{chunk}: \textbf{keep up with} \enspace|\enspace \sig{ipa}: \texttt{/ki:p \textasciicircum p wIð/} \enspace|\enspace \sig{meaning\_vi}: theo kịp xu hướng/tiến độ
+  \item \sig{cloze\_sentence}: \textit{"As a tech student, it takes consistent reading to \_\_\_ rapid advances in AI."}
+  \item \sig{nuance\_note}: Tự nhiên trong cả nói và viết; tránh dịch word-by-word thành \textit{"follow timely"}.
+  \item \sig{my\_sentence}: \textit{"I watch short AI explainers to keep up with new models without burning out."}
+\end{itemize}
+\end{examplebox}
+
+% ==============================================================================
+% CHẶNG 5: CHỨC NĂNG FILE MARKDOWN, NOTEBOOKLM & 6 SKILL GEMINI WEB
+% ==============================================================================
+\reportchapter[Chỉ Mục Markdown, NotebookLM \& 6 Skill Gemini Web]{CHẶNG 05 · HỆ SINH THÁI AI \& CHỈ MỤC}{Chức Năng Từng File Markdown, 4 NotebookLM Sạch \& Bộ 6 Skill Tư Duy Mở Cho Gemini Web}{Phân tách rạch ròi vai trò bản đồ của Markdown và sức mạnh mở rộng tư duy của Gemini Web, với Skill AI Nói chuẩn giọng/ngữ điệu làm trọng tâm số 1}
+
+\chaptermeta{skills/skill-00..05 · 04-ai-teacher.md}{Chỉ mục mở · 4 NotebookLM sạch}{AI Nói không nhại lỗi sai}
+
+\section{Chức Năng Từng File Markdown Chỉ Mục \& Bản Đồ 4 NotebookLM Sạch}
+
+\begin{reporttblr}{colspec={Q[l,m,52mm] X[l,m] Q[c,m,24mm]}}
+  Tệp Markdown (.md) & Chức năng chỉ mục (Cho cả bạn và AI định vị đúng nguồn) & Nạp Notebook nào? \\
+  \sig{README.md} & Bản đồ 3 lớp \& hướng dẫn khởi động 15 phút đầu tiên & Đọc tại máy \\
+  \sig{01-lo-trinh-12-thang-...md} & Khung 4 Khóa học 50/50, Cổng qua Khóa \& quy đổi điểm & \sig{NB-01} \\
+  \sig{02-nghien-cuu-5-web-...md} & Đối chiếu 5 web IELTS + link YouTube/Blog/TikTok Huy Forum & Tra cứu nhanh \\
+  \sig{03-nguon-tai-lieu-4-ky-nang...md} & Xếp hạng Video/Podcast 75/25 (AI 40\% + Đời sống 60\%) \& nguồn từ vựng & \sig{NB-04} \\
+  \sig{04-ai-teacher-notebooklm-...md} & Kiến trúc 4 NotebookLM sạch, 4 rào chắn AI \& 4 Bot ChatGPT Huy Forum & \sig{NB-03} \\
+  \sig{05-lich-hoc-tuan-va-tracker.md} & Thực đơn 3 mức năng lượng, Weekly Quota, 14 ngày đầu \& Error Log & Dùng hằng ngày \\
+  \sig{06-kho-tai-lieu-huy-forum-...md} & Danh mục 12 PDF Huy Forum sau cắt tỉa \& link Drive/Group Files & Tra cứu nhanh \\
+  \sig{07-tu-sach-luyen-tieng-anh-...md} & Xếp hạng tủ sách chuẩn \& 4 web bài tập tổng quát + KeenIELTS & Tra cứu nhanh \\
+  \texttt{skills/ielts-examiner-\allowbreak rubric-...md} & Chuẩn gốc \sig{ielts.org} Band 4.0--9.0, công thức \texttt{(T1+2*T2)/3} & \sig{NB-01} \& \sig{NB-03} \\
+\end{reporttblr}
+
+\begin{conceptbox}[4 NOTEBOOKLM SẠCH]{Nạp Đúng Nguồn -- Tránh Lỗi Font \& Loãng Ngữ Cảnh}
+\begin{itemize}[leftmargin=1.3em,itemsep=2.5pt]
+  \item \textbf{NB-01 (Rubrics \& Writing):} 2 PDF Writing \sig{ielts.org}, \sig{ielts-examiner-rubric-va-cham-bai.md}, \sig{10-writing...100-trang.pdf}, \sig{12-ielts-writing-mastery-guide...pdf}, ebook Pauline Cullen.
+  \item \textbf{NB-02 (Nền tảng \& Error Log):} \sig{01-matGoc}, \sig{02-SKILL-W-From0}, \sig{03-tong-hop-ngu-phap}, \sig{06-vocab-essential-to-advanced}, và Error Log cá nhân xuất từ Web Dashboard. \textit{(Không nạp file \sig{05} vì lệch font text ẩn).}
+  \item \textbf{NB-03 (Speaking):} 2 PDF Speaking \sig{ielts.org}, \sig{07-twoDoorIELTS}, \sig{skill-01} $\rightarrow$ tạo Audio Overview nghe ôn.
+  \item \textbf{NB-04 (Reading, Listening \& Tech-Life):} \sig{08-luyenDocReading}, \sig{09-reverse-reading}, \sig{13-luyen-ielts-cuoi-tuan}, \sig{huy-forum-megalive-5-11}, cộng thêm transcript video AI/Đời sống yêu thích.
+\end{itemize}
+\end{conceptbox}
+
+\section{Cẩm Nang Bộ 6 Skill Cho Gemini Web Gems (Copy 1-Click Trên Web Dashboard)}
+
+\begin{reporttblr}{colspec={Q[l,m,44mm] X[l,m] Q[l,m,46mm]}}
+  Tên Skill (skills/) & Cách vận hành & Điểm đặc sắc thiết kế \\
+  \texttt{skill-00-chi-muc...} & Bản đồ định hướng nguồn trong NotebookLM & Giữ AI tự do mở rộng logic, không trói kịch bản cứng. \\
+  \texttt{skill-01-ai-noi-\allowbreak speaking} \kwred{(\#1)} & Giáo viên Speaking hiện đại cho Gemini Web/Live & \hlkey{Giữ giọng/ngữ điệu chuẩn, KHÔNG nhại lỗi sai}; soi âm cuối/trọng âm; dẫn \textit{Input $\rightarrow$ Cụm $\rightarrow$ Nhại $\rightarrow$ Nói}; công tắc \sig{[CHẤM BAND]}. \\
+  \texttt{skill-02-ai-viet-\allowbreak writing} & Coach viết logic (như review kiến trúc code) & Mặc định nâng cấp 2 mức (6.5 thật \& 7.5 gọn); gõ \sig{[CHẤM BAND]} mới khóa \sig{ielts.org}. \\
+  \texttt{skill-03-ai-doc-\allowbreak reading} & Phân rã câu dài thành Cây Cú Pháp + Socratic & Không đọc hộ đáp án ngay; rút cặp Paraphrase \& Cloze. \\
+  \texttt{skill-04-ai-nghe-\allowbreak listening} & Giải mã nối âm, âm yếu, distractors & Biến 3--5 cụm từ video giải trí thành 2 câu hỏi nói nối sang \sig{Skill 01}. \\
+  \texttt{skill-05-ai-sua-cau...} & Gem chat hằng ngày mọi chủ đề (IT/AI/Đời sống) & Nhận \sig{EN + [VI]} $\rightarrow$ trả lời tự nhiên $\rightarrow$ sửa \hlgreen{100\% tiếng Anh hiện đại} $\rightarrow$ giải thích logic từng bước. \\
+\end{reporttblr}
+
+% ==============================================================================
+% CHẶNG 6: CHUẨN ĐIỂM IELTS.ORG & MASTER CHEAT SHEET 1 TRANG CUỐI
+% ==============================================================================
+\reportchapter[Chuẩn Điểm ielts.org \& Cheat Sheet 1 Trang]{CHẶNG 06 · CHUẨN ĐÁNH GIÁ \& CHEAT SHEET}{Thang Điểm Chính Thức ielts.org (Band 4.0--7.0), Trọng Số \& Bảng Tóm Tắt 1 Trang}{Tổng hợp đầy đủ công thức quy đổi điểm trung thực để tự đo tiến độ chính xác trước khi bước vào kỳ thi máy}
+
+\chaptermeta{ielts-writing-band-descriptors-2023.pdf}{Cập nhật May 2023+}{Không tự cộng nhẩm · Chú ý CC vs TR}
+
+\begin{formulabox}[CÔNG THỨC CHÍNH THỨC]{Quy Đổi Điểm Reading/Listening \& Trọng Số Writing}
+\begin{itemize}[leftmargin=1.3em,itemsep=2pt]
+  \item \textbf{Writing Overall (Task 2 nặng gấp đôi Task 1):} $\text{Writing} = \operatorname{round}_{0.5}\!\left(\dfrac{\text{Task 1} + 2 \times \text{Task 2}}{3}\right)$.
+  \item \textbf{Làm tròn IELTS:} Trung bình cộng 4 kỹ năng (hoặc 4 tiêu chí) lẻ $< 0.25 \rightarrow .0$; từ $0.25 \rightarrow < 0.75$ lên $.5$; $\ge 0.75$ lên $.0$ kế tiếp.
+  \item \textbf{Quy đổi câu đúng $/40$ (Listening | Academic Reading):} Band \textbf{4.0} (\sig{11--12 | 10--12}) $\cdot$ \textbf{5.0} (\sig{16--17 | 15--18}) $\cdot$ \textbf{5.5} (\sig{18--22 | 19--22}) $\cdot$ \textbf{6.0} (\sig{23--25 | 23--26}) $\cdot$ \textbf{6.5} (\sig{26--29 | 27--29}) $\cdot$ \textbf{7.0} (\sig{30--31 | 30--32}).
+\end{itemize}
+\formulalegend{Quy tắc giới hạn điểm gốc của \sig{ielts.org}: \textit{"Bolded text indicates negative features that will limit a rating."} Nếu Task 1 thiếu Overview hoặc Task 2 thiếu chia đoạn (nằm ở \textbf{CC}) / sót vế câu hỏi (nằm ở \textbf{TR}), điểm tiêu chí đó bị chặn trần ở Band 5.0--5.5.}
+\end{formulabox}
+
+\newpage
+\section*{Master Cheat Sheet: 1 Trang Tóm Tắt Dán Bàn Học}
+\addcontentsline{toc}{section}{Master Cheat Sheet: 1 Trang Tóm Tắt Dán Bàn Học}
+
+\noindent
+\begin{minipage}[t]{0.488\linewidth}
+  \begin{cheatsheetcard}{ZoneBlue}{[01]}{4 KHÓA HỌC 12 THÁNG (50/50)}
+    \textbf{K1 (T1--3):} \texttt{01-matGoc} $\rightarrow$ \texttt{02-SKILL-W-From0}, \texttt{05}, \texttt{03} Debug, IPA ForumFlash, DailyDictation, BBC 6m, \texttt{Skill 05}.\\
+    \textbf{K2 (T4--6):} \texttt{07-twoDoorIELTS}, \texttt{06-vocab}, \texttt{12-Mastery}, \texttt{08-Reading}, \texttt{13-Cuối tuần}, ELLLO, Kurzgesagt.\\
+    \textbf{K3 (T7--10):} \texttt{09-Reverse}, \texttt{10-T1T2}, \texttt{11-T2}, Pauline Cullen free ebook, Cam 9--14 theo dạng.\\
+    \textbf{K4 (T10.5--12):} Full Test thi máy Cam 15--20 + Inspera BC/IDP + Forecast Bots + vá Error Log.
+  \end{cheatsheetcard}
+  \vspace{4pt}
+  \begin{cheatsheetcard}{ZoneTeal}{[02]}{NHỊP HỌC LINH ĐỘNG 1h--1h30/NGÀY}
+    \textbf{Xanh (75--90p):} 45p Trọng tâm Khóa + 35p Video/Nói AI/Cloze.\\
+    \textbf{Vàng (45--60p):} 25p Dictation/Viết ngắn + 25p Nghe vui/Kể lại.\\
+    \textbf{Đỏ (25--30p Tuần thi):} 10p Cloze + 15p BBC 6m + 1 tin \texttt{EN+[VI]}.\\
+    \textbf{Weekly Quota (8 ô):} 3 Nghe + 2 Đọc + 2--3 Nói + 2 Viết + 75\% Video vui tự do.
+  \end{cheatsheetcard}
+  \vspace{4pt}
+  \begin{cheatsheetcard}{ZoneOrange}{[03]}{QUY TẮC NẠP NOTEBOOKLM SẠCH}
+    \textbf{NB-01:} 2 PDF Writing gốc + \texttt{10-T1T2} + \texttt{12-Mastery}.\\
+    \textbf{NB-02:} \texttt{01} + \texttt{02} + \texttt{03} + \texttt{06} + Error Log \textit{(Cấm nạp file 05)}.\\
+    \textbf{NB-03:} 2 PDF Speaking gốc + \texttt{07-twoDoorIELTS} + \texttt{Skill 01}.\\
+    \textbf{NB-04:} \texttt{08} + \texttt{09} + \texttt{13} + \texttt{Megalive 5.11} + Video transcripts.
+  \end{cheatsheetcard}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.488\linewidth}
+  \begin{cheatsheetcard}{ZoneViolet}{[04]}{6 SKILL GEMINI WEB (TƯ DUY MỞ)}
+    \textbf{Skill 00:} Chỉ mục bản đồ tài liệu trong NotebookLM.\\
+    \textbf{Skill 01 (\#1 AI Nói):} Giữ ngữ điệu chuẩn, KHÔNG nhại lỗi sai; Input $\rightarrow$ Cụm $\rightarrow$ Nhại $\rightarrow$ Nói; soi \texttt{-s/-ed} \& trọng âm.\\
+    \textbf{Skill 02 (Viết):} Sửa logic \& 2 mức câu hiện đại; \texttt{[CHẤM BAND]} mới khóa \texttt{ielts.org}.\\
+    \textbf{Skill 03 \& 04:} Cây cú pháp đọc + giải mã nối âm nghe.\\
+    \textbf{Skill 05 (Hằng ngày):} Gõ \texttt{EN+[VI]} $\rightarrow$ sửa 100\% hiện đại + giải thích tại sao.
+  \end{cheatsheetcard}
+  \vspace{4pt}
+  \begin{cheatsheetcard}{ZoneEmerald}{[05]}{THẺ TỪ VỰNG WEB FLASHCARD}
+    \textbf{Không học từ đơn rời rạc.} Lưu đúng cấu trúc Cloze:\\
+    \texttt{chunk} + \texttt{cloze\_sentence} (đục lỗ) + \texttt{ipa} + \texttt{meaning\_vi} + \texttt{nuance\_note} + \texttt{my\_sentence}.\\
+    \textbf{Nguồn chuẩn:} K1 (\texttt{05}, 4000 từ, BBC 6m) $\rightarrow$ K2 (\texttt{06}, \texttt{07}, Ozdic) $\rightarrow$ K3 (ForumFlash 25 topic, Paraphrase Reading).
+  \end{cheatsheetcard}
+  \vspace{4pt}
+  \begin{cheatsheetcard}{ZoneRed}{[06]}{CHẶN LỖI KÉO TRẦN BAND 5.0--5.5}
+    \textbf{Task 1:} Bắt buộc có \texttt{Overall} + số liệu chọn lọc chính xác.\\
+    \textbf{Task 2:} Trả lời đủ hết vế đề (TR) + Chia đúng 4 đoạn rõ ý trung tâm (CC) + Cấm lỗi \textit{comma splice}.\\
+    \textbf{Speaking:} Không học vẹt từ văn viết (\textit{reside, plethora}); luôn kiểm chéo âm cuối trên \texttt{YouGlish} / \texttt{ForumFlash IPA} / tự ghi âm.
+  \end{cheatsheetcard}
+\end{minipage}
+
+\end{document}
